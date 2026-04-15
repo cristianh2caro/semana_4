@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Faro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>El Faro</h1>
+    <img src="logo.png" alt="Logo">
+    <p id="fecha-hora"></p>
+</header>
+    
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#deporte">Deporte</a>
+    <a href="#negocios">Negocios</a>
+</nav>
+
+<section id="inicio">
+    <h2>Noticias Generales</h2>
+    <p>Total de artículos: <span id="contador">0</span></p>
+<h3>Agregar nuevo artículo</h3>
+
+<input type="text" id="titulo" placeholder="Título del artículo">
+<input type="text" id="contenido" placeholder="Contenido del artículo">
+<button onclick="agregarArticulo()">Agregar</button>
+
+<div id="lista-articulos"></div>
+    <table>
+        <tr>
+            <th>Título</th>
+            <th>Categoría</th>
+            <th>Contenido</th>
+        </tr>
+        <tr>
+            <td>Ciudad crece rápidamente</td>
+            <td>General</td>
+            <td>El crecimiento urbano ha aumentado en los últimos años...</td>
+        </tr>
+        <tr>
+            <td>Nueva tecnología en escuelas</td>
+            <td>Educación</td>
+            <td>Se implementan herramientas digitales en colegios...</td>
+        </tr>
+        <tr>
+            <td>Cambio climático preocupa</td>
+            <td>Medio ambiente</td>
+            <td>Expertos advierten sobre el impacto ambiental...</td>
+        </tr>
+    </table>
+
+<h2>Multimedia</h2>
+
+<div class="multimedia">
+
+    <h3>Crecimiento urbano</h3>
+    <video controls width="400">
+        <source src="video2.mp4" type="video/mp4">
+    </video>
+
+    <h3>Audio - Cambio Climático</h3>
+    <audio controls>
+        <source src="audio.mp4" type="audio/mp3">
+    </audio>
+
+</div>
+<section id="deporte">
+    <h2>Deportes</h2>
+
+    <table>
+        <tr>
+            <th>Título</th>
+            <th>Categoría</th>
+            <th>Contenido</th>
+        </tr>
+        <tr>
+            <td>Equipo local gana campeonato</td>
+            <td>Fútbol</td>
+            <td>El equipo logró una victoria histórica...</td>
+        </tr>
+        <tr>
+            <td>Torneo internacional</td>
+            <td>Tenis</td>
+            <td>Jugadores compiten en evento global...</td>
+        </tr>
+        <tr>
+            <td>Nueva liga deportiva</td>
+            <td>Basket</td>
+            <td>Se crea una nueva competencia nacional...</td>
+        </tr>
+    </table>
+</section>
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <textarea id="mensaje" placeholder="Escribe tu mensaje"></textarea>
+    <button onclick="enviarMensaje()">Enviar</button>
+
+    <p id="respuesta"></p>
+</section>
+<section id="negocios" class="grid-negocios">
+    <h2>Negocios</h2>
+
+    <article>
+        <h3>Startup chilena crece</h3>
+        <p>Categoría: Emprendimiento</p>
+        <p>Una nueva empresa tecnológica ha logrado expandirse...</p>
+    </article>
+
+    <article>
+        <h3>Innovación digital</h3>
+        <p>Categoría: Tecnología</p>
+        <p>Empresas adoptan nuevas soluciones digitales...</p>
+    </article>
+
+    <article>
+        <h3>Mercado en alza</h3>
+        <p>Categoría: Economía</p>
+        <p>Indicadores económicos muestran crecimiento...</p>
+    </article>
+</section>
+
+<footer>
+    <p>© 2026 El Faro</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
